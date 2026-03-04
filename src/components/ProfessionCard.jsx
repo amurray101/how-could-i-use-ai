@@ -1,0 +1,24 @@
+import ProfessionAvatar from './ProfessionAvatar';
+
+export default function ProfessionCard({ profession, onSelect }) {
+  return (
+    <button
+      className="char-select-slot"
+      onClick={() => onSelect(profession)}
+      style={{
+        '--plate-bg': profession.accentColor,
+      }}
+    >
+      <div className="char-select-figure">
+        <div className="char-select-avatar">
+          <ProfessionAvatar professionId={profession.id} size={150} />
+        </div>
+        <div className="char-select-shadow" />
+      </div>
+      <div className="char-select-nameplate">
+        <span className="char-select-name">{profession.label}</span>
+        <span className="char-select-desc">{profession.description}</span>
+      </div>
+    </button>
+  );
+}
