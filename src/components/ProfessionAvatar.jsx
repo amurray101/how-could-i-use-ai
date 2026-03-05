@@ -1907,8 +1907,19 @@ const AVATAR_MAP = {
   'pilates-studio-owner': PilatesOwnerAvatar,
 };
 
-export default function ProfessionAvatar({ professionId, size = 120 }) {
+export default function ProfessionAvatar({ professionId, size = 120, avatarSvg }) {
   const AvatarComponent = AVATAR_MAP[professionId];
-  if (!AvatarComponent) return null;
-  return <AvatarComponent size={size} />;
+  if (AvatarComponent) return <AvatarComponent size={size} />;
+
+  if (avatarSvg) {
+    return (
+      <div
+        className="dynamic-avatar"
+        style={{ width: size, height: size * (160 / 120) }}
+        dangerouslySetInnerHTML={{ __html: avatarSvg }}
+      />
+    );
+  }
+
+  return null;
 }

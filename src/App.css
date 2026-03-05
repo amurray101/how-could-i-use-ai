@@ -158,6 +158,55 @@
   color: rgba(255, 255, 255, 0.85);
 }
 
+/* --- Community Section --- */
+
+.community-section-label {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1rem;
+  color: #A09B93;
+  text-align: center;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.community-roster {
+  opacity: 0.92;
+}
+
+/* --- Dynamic Avatar (community-generated SVGs) --- */
+
+.dynamic-avatar svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* --- Admin Delete Button --- */
+
+.admin-delete-btn {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  z-index: 10;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #E53E3E;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.admin-delete-btn:hover {
+  background: #C53030;
+  transform: scale(1.15);
+}
+
 /* --- Custom Profession Bar --- */
 
 .custom-profession-bar {

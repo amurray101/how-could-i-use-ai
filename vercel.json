@@ -3,6 +3,9 @@
   "functions": {
     "api/generate.js": {
       "maxDuration": 60
+    },
+    "api/professions.js": {
+      "maxDuration": 30
     }
   },
   "rewrites": [

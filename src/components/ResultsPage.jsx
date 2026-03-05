@@ -399,7 +399,7 @@ export default function ResultsPage({ profession, content, onBack }) {
         style={{ background: profession.softBg }}
       >
         <span className="results-header-avatar">
-          <ProfessionAvatar professionId={profession.id} size={72} />
+          <ProfessionAvatar professionId={profession.id} size={72} avatarSvg={profession.avatar} />
         </span>
         <div>
           <h1 className="results-header-title">
